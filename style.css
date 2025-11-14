@@ -81,35 +81,29 @@ label{
 
 
 
-/* For Mobile Phones (max-width: 480px) */
-@media(max-width: 480px){
+/* Tablet */
+@media (max-width: 768px){
+    .parent-div{
+        width: 80%;
+    }
+}
 
+/* Mobile */
+@media (max-width: 480px){
     .parent-div{
         width: 90%;
-        margin: 40px auto;
-        padding: 18px;
+        padding: 20px;
     }
 
     h1{
         font-size: 30px;
-        margin-bottom: 20px;
     }
 
     .input-div{
         font-size: 18px;
     }
 
-    input{
-        height: 32px;
-        font-size: 14px;
-    }
-
     button{
         width: 100%;
-        margin-top: 20px;
-    }
-
-    #showResult{
-        font-size: 18px;
     }
 }
