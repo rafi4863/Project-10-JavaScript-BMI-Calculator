@@ -79,31 +79,16 @@ label{
 
 
 
-
-
-/* Tablet */
-@media (max-width: 768px){
-    .parent-div{
-        width: 80%;
-    }
-}
-
-/* Mobile */
+/* RESPONSIVE FOR MOBILE */
 @media (max-width: 480px){
-    .parent-div{
-        width: 90%;
-        padding: 20px;
-    }
-
     h1{
-        font-size: 30px;
+        font-size: 28px;
     }
-
     .input-div{
-        font-size: 18px;
+        font-size: 17px;
     }
-
     button{
-        width: 100%;
+        width: 100%;  /* FULL width button in mobile */
+        text-align: center;
     }
 }
