@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="parent-div">
+
+        <h1>BMI Calculator</h1>
+
+        <div class="input-div">
+            <label for="age">Age : </label>
+            <input type="number" id="age" placeholder="Enter your age">
+        </div>
+
+
+        <div class="input-div">
+            <label for="weight">Weight (Kg) : </label>
+            <input type="number" id="weight" placeholder="Enter your weight">
+        </div>
+
+
+        <div class="input-div">
+            <label for="height">Height (Cm) : </label>
+            <input type="number" id="height" placeholder="Enter your height">
+        </div>
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <div id="showResult">
+
+        </div>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

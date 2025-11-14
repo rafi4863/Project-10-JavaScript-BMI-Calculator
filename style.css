@@ -1,0 +1,115 @@
+*{
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;    
+}
+
+body{
+    background-image: url(images/02a0b9_89375fa5c42d4a00bc5df6c1bc662b90~mv2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+}
+.parent-div{
+    width: 450px;
+    height: 570px;
+    margin: 80px auto;
+    padding: 20px;
+    background-color: rgb(139, 59, 59);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 0 100px black;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 50px;
+    font-weight: bold;
+    color: rgb(86, 206, 86);
+}
+
+.input-div{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    color: white;
+}
+ input{
+    height: 30px;
+    width: calc(100% - 20px);
+    padding-left: 10px ;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+ }
+
+ button{
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 16px;
+    background-color: rgb(4, 155, 4);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px;
+    margin-left: 120px;
+ }
+ button:hover{
+    background-color: green;
+ }
+
+
+#showResult{
+    border-radius: 8px;
+    padding: 5px 0px;
+    background-color: rgb(4, 150, 4);
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* For Mobile Phones (max-width: 480px) */
+@media(max-width: 480px){
+
+    .parent-div{
+        width: 90%;
+        margin: 40px auto;
+        padding: 18px;
+    }
+
+    h1{
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .input-div{
+        font-size: 18px;
+    }
+
+    input{
+        height: 32px;
+        font-size: 14px;
+    }
+
+    button{
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    #showResult{
+        font-size: 18px;
+    }
+}
