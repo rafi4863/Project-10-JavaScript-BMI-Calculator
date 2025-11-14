@@ -79,16 +79,24 @@ label{
 
 
 
-/* RESPONSIVE FOR MOBILE */
-@media (max-width: 480px){
-    h1{
-        font-size: 28px;
+/* ========= RESPONSIVE FIX (MOBILE) ========= */
+@media (max-width: 768px) {
+
+    .parent-div {
+        width: 90%;
+        margin: 20px auto !important;
+        padding: 20px;
     }
-    .input-div{
-        font-size: 17px;
+
+    .parent-div button {
+        width: 100% !important;      /* পুরো div-এর ভিতরে থাকবে */
+        margin: 15px 0 0 0 !important;
+        display: block !important;
+        padding: 12px !important;
+        box-sizing: border-box !important;
     }
-    button{
-        width: 100%;  /* FULL width button in mobile */
-        text-align: center;
+
+    input {
+        width: 100% !important;
     }
 }
